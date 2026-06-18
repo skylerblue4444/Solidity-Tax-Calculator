@@ -1,0 +1,1 @@
+# Solidity-Tax-Calculator\n\n## Overview\nEnterprise-grade tax calculator implementation in Solidity.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/Solidity-Tax-Calculator.git\ncd Solidity-Tax-Calculator\n# Build instructions depend on the language\n```\n
